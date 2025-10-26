@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Dashboard — SmartTasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dash-body">
+
+  <!-- Header -->
+  <header class="header">
+    <button id="menuBtn" class="icon-btn">☰</button>
+    <img src="logo.png" alt="Logo" class="header-logo"/>
+    <div class="header-time">
+      <span id="dateDisplay"></span>
+      <span id="timeDisplay"></span>
+    </div>
+  </header>
+
+  <!-- Sidebar -->
+  <aside id="sideMenu" class="side-menu">
+    <button id="homeBtn" class="menu-item">🏠 Home</button>
+    <button id="completedBtn" class="menu-item">✅ Completed</button>
+    <button id="trashBtn" class="menu-item">🗑️ Trash</button>
+    <button id="logoutBtn" class="menu-item logout">🚪 Logout</button>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+    <section class="add-card">
+      <input id="taskInput" type="text" placeholder="Add a task..." />
+      <select id="prioritySelect">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      <button id="addBtn" class="add-btn">＋</button>
+    </section>
+
+    <section class="list-card">
+      <h3>Tasks</h3>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+  </main>
+
+  <!-- Completed Popup -->
+  <div id="completedPopup" class="popup hidden">
+    <div class="popup-inner">
+      <h3>Completed Tasks</h3>
+      <ul id="completedList"></ul>
+      <button id="closeCompleted" class="btn">Close</button>
+    </div>
+  </div>
+
+  <!-- Trash Popup -->
+  <div id="trashPopup" class="popup hidden">
+    <div class="popup-inner">
+      <h3>Trash</h3>
+      <ul id="trashList"></ul>
+      <button id="closeTrash" class="btn">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
